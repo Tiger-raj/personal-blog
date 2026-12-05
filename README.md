@@ -55,7 +55,7 @@ This personal blog application allows users to read blog posts, create accounts,
 ## 🚀 Installation and Setup
 
 ### Prerequisites
-- Node.js (v14 or higher)
+- Node.js 20 or newer (required by React Router 7)
 - MongoDB
 - Firebase account (for Google Auth and image storage)
 
